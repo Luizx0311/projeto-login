@@ -1,51 +1,134 @@
 @charset "UTF-8";
 
-:root{
-    --cor1: #49a09d;
-    --cor2: #5f2c82;
+:root {
+    --cor1: #49a09d; /* back degradê*/
+    --cor2: #5f2c82; /* back simples */
+    --cor3: #94CFCD; /* input */
+    --cor4: #6cd3cf; /* esqueci senha hover */
+    --cor5: #53aaa7; /* Entrar normal */
+    --cor6: #2D6462; /* Entrar hover */
 }
+
 html , body {
     width: 100vw;
-    height: 100vh;
+    height: 100vh; 
 }
-body{
-    margin:0;
-    padding:0;
-    box-sizing: border-box;
+
+body {
+    margin: 0px;
+    padding: 0px;
+    background-color: var(--cor2);
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-main{
+main {
+    height: 100vh;
     position: relative;
-    display: block;
-    height:100vh;
-    border:1px solid blue
 }
-section#login{
+
+section#login {
+    top: 50%;
+    left: 50%;
+    width: 250px;
     position: absolute;
-    top:50%;
-    left:50%;
+    border-radius: 20px;
+    background-color: white;
     transform: translate(-50%, -50%);
-    width: 16em;
-    border: 1px solid black;
+    box-shadow: 1px 1px 10px rgba(0, 0, 0, 0.7);
 }
 
-div{
-    display:block;
+#imagem {
+    height: 12.5em;
+    background-color: black;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-attachment: contain;
+    border-radius: 20px 20px 0px 0px;
+    background-position: center center;
+    background-image: url(../imagens/img-building.jpg);
 }
 
-img{
-    display: block;
-    width: 100%;
-    height: auto;
-}
-
-#formulario{
+#formulario {
     padding: 10px;
-    
-    font-size: 0.9em;
-
 }
-#formulario h1{
+
+#formulario h1 {
+    margin: 0px;
     text-align: center;
+    margin-bottom: 10px;
+}
+
+#formulario p {
+    margin:5px 0px;
+    font-size: 0.8em;
+}
+
+div.inputcampo {
+    width: 100%;
+    height: 2.6em;
+    margin-bottom: 5px;
+    border-radius: 9px;
+    position: relative;
+    background-color: var(--cor2);
+}
+
+.material-symbols-outlined {
+    color:white;
+    padding: 9px 6px 9px 8px;
+    font-variation-settings: "FILL" 1;
+}
+
+.input {
+    width: 11em;
+    border:none;
+    font-size: 1em;
+    border-radius: 8px;
+    position: absolute;
+    margin: 3px 0px 0px 1px;
+    padding:9px 5px 10px 7px;
+    background-color: var(--cor3);
+}
+
+.input:focus {
+    background-color: white;
+}
+
+#entrar {
+    width: 100%;
+    border: none;
+    height: 40px;
+    color: white;
+    font-size: 0.95em;
+    border-radius: 9px;
+    margin-bottom: 5px;
+    background-color: var(--cor5);
+}
+
+#entrar:hover{
+    cursor: pointer;
+    background-color: var(--cor6);
+}
+
+#divrecsenha {
+    height: 40px;
+    margin-top: 0px;
+    margin-bottom: 10px;
+}
+
+#recsenha {
+    margin-top:0px;
+    padding:8px 41px;
+    border-radius: 9px;
+    color: var(--cor6);
+    border: 1px solid var(--cor5);
+    text-align: center;text-decoration: none;
+}
+
+#recsenha:hover {
+    background-color: var(--cor4);
+}
+
+#mailicon {
+    font-size: 1em ;
+    color: var(--cor6);
 }
